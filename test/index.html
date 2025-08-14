@@ -690,7 +690,7 @@
           "iPod",
         ].includes(navigator.platform) ||
         // iPad on iOS 13 detection
-        (navigator.userAgent.includes("Mac") && "ontouchend" in document)
+        (navigator.userAgent.includes("Mac") && (navigator.maxTouchPoints > 1 || "ontouchend" in document))
       );
     }
 
